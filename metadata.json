@@ -1,0 +1,5 @@
+{
+  "name": "AI Student Travel Planner",
+  "description": "An AI-powered travel planner that generates budget-friendly and exciting itineraries for students. Enter your destination, budget, and interests to get a customized travel plan.",
+  "requestFramePermissions": []
+}
